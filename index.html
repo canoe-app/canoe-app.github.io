@@ -65,10 +65,9 @@
     position: relative; overflow: hidden; border-radius: var(--round); text-align: center;
     padding: clamp(3.5rem, 8vw, 5.5rem) var(--edge) 0;
     background:
-      radial-gradient(60% 55% at 50% 0%, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0) 70%),
-      linear-gradient(180deg, #e3f2fd 0%, var(--sky-pale) 38%, var(--sky-mid) 74%, var(--sky) 100%);
+      linear-gradient(180deg, var(--sky) 0%, var(--sky-mid) 30%, var(--sky-pale) 66%, #fff 100%);
   }
-  .mark { width: 54px; height: 54px; border-radius: 13px; margin: 0 auto 1.6rem; box-shadow: 0 8px 22px -8px rgba(20, 90, 160, 0.45); }
+  .mark { display: block; width: clamp(11rem, 22vw, 15rem); height: auto; margin: 0 auto 1.8rem; }
   .hero h1 { font-size: clamp(2.7rem, 6.6vw, 5rem); line-height: 1.02; margin-bottom: 1.1rem; }
   .lede { font-size: clamp(1.02rem, 1.5vw, 1.15rem); color: #2e4256; max-width: 32rem; margin: 0 auto 1.8rem; }
   .stage { position: relative; max-width: 54rem; margin: clamp(2.8rem, 6vw, 4rem) auto 0; padding: 0 1.5rem; }
@@ -217,7 +216,7 @@
 
 <div class="wrap">
   <header class="hero">
-    <img class="mark" src="assets/icon-180.png" alt="" width="54" height="54">
+    <img class="mark" src="assets/canoe-wordmark.svg" alt="Canoe Classroom Manager" width="1162" height="362">
     <h1>Retire the sticker chart.</h1>
     <p class="lede">Points, attendance, jobs, rewards, groups and your schedule, together in one app for iPad and iPhone.</p>
     <a class="pill" href="https://apps.apple.com/app/id6830322624">Download on the App Store
