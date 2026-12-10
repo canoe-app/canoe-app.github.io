@@ -96,8 +96,12 @@
   }
   .phone { background: #1c2128; border-radius: 16% / 7.4%; overflow: hidden; box-shadow: 0 24px 50px -18px rgba(10, 50, 100, 0.5); }
   .phone img { margin: 3.2%; width: 93.6%; border-radius: 13.5% / 6.2%; }
-  .tv .screen { background: #161b21; border-radius: 10px; padding: clamp(4px, 0.6vw, 8px); }
+  .tv { position: relative; padding-bottom: 1.5rem; }
+  .tv .screen { background: #161b21; border-radius: 10px; padding: clamp(5px, 0.7vw, 9px); box-shadow: 0 22px 44px -22px rgba(10, 50, 100, 0.45); }
   .tv .screen img { border-radius: 3px; width: 100%; }
+  .tv::after { content: ""; position: absolute; left: 50%; bottom: 0.4rem; width: 30%; height: 0.5rem; transform: translateX(-50%); background: #9fb6cb; border-radius: 0 0 8px 8px; }
+  .tv-stage { position: relative; padding-right: 9%; }
+  .tv-stage .phone { position: absolute; right: 0; bottom: 0; width: 21%; }
 
   section { padding-top: clamp(4.5rem, 9vw, 7rem); }
   .eyebrow { font-size: 0.92rem; font-weight: 500; color: var(--link); margin: 0 0 0.8rem; letter-spacing: -0.01em; }
@@ -117,7 +121,7 @@
   .tile.pale { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); grid-template-rows: auto 1fr; column-gap: 1.5rem; }
   .tile.pale h3 { grid-column: 1 / -1; }
   .tile.pale p { color: #2e4256; max-width: 17rem; grid-column: 1; grid-row: 2; align-self: end; }
-  .tile.pale .tile-img { grid-column: 2; grid-row: 2; align-self: end; margin: 1.5rem -14% 0 0; }
+  .tile.pale .tile-img { grid-column: 2; grid-row: 2; align-self: end; margin: 1.5rem 0 0; }
   .tile.sky { background: linear-gradient(160deg, var(--sky-mid) 0%, var(--sky) 100%); color: #fff; }
   .tile.sky p { color: #fff; font-weight: 500; }
   .tile.sky .more { color: #fff; }
@@ -190,7 +194,7 @@
     .tile { min-height: 15rem; }
     .tile.pale { grid-template-columns: 1fr; }
     .tile.pale p { grid-row: auto; margin-top: 1rem; }
-    .tile.pale .tile-img { grid-column: 1; grid-row: auto; margin: 1.5rem -18% 0 12%; }
+    .tile.pale .tile-img { grid-column: 1; grid-row: auto; margin: 1.5rem 0 0; }
     .stage { padding: 0 0.25rem; }
     .stage .phone { width: 27%; right: -0.5rem; }
     .strip ul { gap: 0.5rem 1.4rem; }
@@ -240,7 +244,10 @@
       <div class="tile pale">
         <h3>Their points, on the big screen.</h3>
         <p>Connect your classroom TV with AirPlay or a cable. The class sees points, timers and picks. Your controls stay in your hand.</p>
-        <div class="tile-img tv"><div class="screen"><img src="assets/tv-points.webp" alt="Smart Display on a classroom TV: Grade 4’s student tiles with each student’s points." width="1600" height="900" loading="lazy"></div></div>
+        <div class="tile-img tv-stage">
+          <div class="tv"><div class="screen"><img src="assets/tv-points.webp" alt="Smart Display on a classroom TV: Grade 4’s student tiles with each student’s points." width="1600" height="900" loading="lazy"></div></div>
+          <div class="phone"><img src="assets/iphone-points.webp" alt="Canoe on iPhone: the Points screen the teacher uses to award points." width="640" height="1391" loading="lazy"></div>
+        </div>
       </div>
       <div class="tile sky">
         <h3>No account. No ads. No tracking.</h3>
