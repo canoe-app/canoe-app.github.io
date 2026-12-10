@@ -352,7 +352,7 @@
   // Opened as a file on a computer (not from the website), send the guide and privacy links to the live pages.
   if (location.protocol === 'file:') {
     document.querySelectorAll('a[href^="/"]').forEach(function (a) {
-      a.setAttribute('href', 'https://canoe-app.github.io' + a.getAttribute('href'));
+      a.setAttribute('href', 'https://canoeapp.xyz' + a.getAttribute('href'));
     });
     document.querySelectorAll('a[href="./"]').forEach(function (a) { a.setAttribute('href', 'index.html'); });
   }
