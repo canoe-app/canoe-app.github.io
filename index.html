@@ -25,8 +25,8 @@
       radial-gradient(45% 60% at 100% 0%, rgba(190,226,251,0.9) 0%, rgba(190,226,251,0) 70%),
       radial-gradient(90% 80% at 0% 100%, rgba(12,78,150,0.8) 0%, rgba(12,78,150,0) 70%),
       linear-gradient(200deg, #5fb0f0 0%, #2f88dc 28%, #1d74c9 55%, #155fb0 100%);
-    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --display: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     --edge: clamp(1rem, 4vw, 2.5rem);
   }
   * { box-sizing: border-box; }
@@ -84,6 +84,12 @@
   /* ---------- devices ---------- */
   .tablet { background: #1c2128; border-radius: clamp(16px, 2.2vw, 30px); padding: clamp(7px, 0.9vw, 12px); }
   .tablet img { border-radius: clamp(10px, 1.3vw, 18px); width: 100%; }
+  /* Scale corners and bezel with each tablet's own width, so small ones keep a tablet shape. */
+  @supports (width: 1cqw) {
+    .stage, .shot { container-type: inline-size; }
+    .tablet { border-radius: 3.4cqw; padding: 1.5cqw; }
+    .tablet img { border-radius: 2cqw; }
+  }
   .phone { background: #1c2128; border-radius: 16% / 7.4%; padding: 0; overflow: hidden; box-shadow: 0 24px 50px -18px rgba(0, 20, 50, 0.5); }
   .phone img { margin: 3.2%; width: 93.6%; border-radius: 13.5% / 6.2%; }
   .tv { position: relative; padding-bottom: 1.8rem; }
