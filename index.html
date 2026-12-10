@@ -174,7 +174,7 @@
     <ul>
       <li class="optional"><a href="#features">Features</a></li>
       <li class="optional"><a href="#pricing">Pricing</a></li>
-      <li><a href="guide/">User Guide</a></li>
+      <li><a href="/userguide/">User Guide</a></li>
       <li><a class="get" href="https://apps.apple.com/app/id6830322624">Download</a></li>
     </ul>
   </div>
@@ -289,7 +289,7 @@
       <p class="eyebrow">Private by design</p>
       <h2>No account. No ads. No&nbsp;tracking.</h2>
       <p class="sub">Your class stays on your device, with optional end-to-end encrypted iCloud Sync between your iPhone and iPad.</p>
-      <a class="link-more" href="privacy/">Read the privacy policy</a>
+      <a class="link-more" href="/privacy/">Read the privacy policy</a>
       <ul class="facts">
         <li><strong>No sign-up</strong><span>Open Canoe and start. There’s no account to create.</span></li>
         <li><strong>Stays on your device</strong><span>We do not receive your classroom information through your use of the app.</span></li>
@@ -332,8 +332,8 @@
     <div class="row">
       <img src="assets/canoe-wordmark-blue.svg" alt="Canoe Classroom Manager" width="1162" height="362" loading="lazy">
       <ul>
-        <li><a href="guide/">User Guide</a></li>
-        <li><a href="privacy/">Privacy Policy</a></li>
+        <li><a href="/userguide/">User Guide</a></li>
+        <li><a href="/privacy/">Privacy Policy</a></li>
         <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></li>
         <li><a href="mailto:canoe.app@proton.me">canoe.app@proton.me</a></li>
       </ul>
@@ -343,12 +343,12 @@
 </footer>
 
 <script>
-  // Opened as a file on a computer (not from the website), folder links need index.html added.
+  // Opened as a file on a computer (not from the website), send the guide and privacy links to the live pages.
   if (location.protocol === 'file:') {
-    document.querySelectorAll('a[href$="/"]').forEach(function (a) {
-      var href = a.getAttribute('href');
-      if (!/^[a-z]+:/i.test(href)) a.setAttribute('href', href + 'index.html');
+    document.querySelectorAll('a[href^="/"]').forEach(function (a) {
+      a.setAttribute('href', 'https://canoe-app.github.io' + a.getAttribute('href'));
     });
+    document.querySelectorAll('a[href="./"]').forEach(function (a) { a.setAttribute('href', 'index.html'); });
   }
 </script>
 </body>
