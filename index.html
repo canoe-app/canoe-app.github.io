@@ -167,23 +167,12 @@
     .tile { border-radius: 22px; }
   }
 
-  /* Interactive iPad and iPhone preview */
+  /* iPad and iPhone screenshots */
 .board{width:100%;min-width:0;position:relative}
 .pad{padding:1.7%;background:#18191d;border-radius:4.2% / 5.5%;box-shadow:0 18px 38px -15px #0b2f67a1,0 0 0 1.5px #737883,0 0 0 2px #182035}
 .app-screen{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:2.6% / 3.46%;background:#1d1e55}
-.app-screen img,.app-screen canvas,.zones{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none}
-.app-screen [hidden]{display:none}
-.zones button{position:absolute;border-radius:999px;background:transparent;touch-action:manipulation;padding:0;-webkit-tap-highlight-color:transparent}
-.zones button:focus-visible{outline:2px solid #117bff;outline-offset:0;box-shadow:0 0 0 4px #fff}
-.zones button:active{background:#11182726}
-@media(hover:hover){.zones button:hover{box-shadow:inset 0 0 0 1.5px #ffffffa6;background:#ffffff14}}
+.app-screen img{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none}
 
-.caption{display:flex;justify-content:center;margin-top:10px}
-.caption button{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;color:white;background:transparent;font-size:14px;font-weight:550}
-.caption svg{width:16px;height:16px}
-.caption button:hover{text-decoration:underline;text-underline-offset:3px}
-button{border:none;cursor:pointer;font:inherit}
-.caption button:focus-visible{outline:2px solid white;outline-offset:2px}
 .hero{padding:clamp(2rem,4vw,4.5rem) 0 clamp(1.5rem,3.5vw,3.5rem);background:linear-gradient(0deg,rgba(10,53,114,.23),transparent 60%),var(--brand)}
 .bar .wrap,.hero .wrap{max-width:88rem}
 .hero .wrap{display:grid;grid-template-columns:36% 61%;gap:3%;align-items:center}
@@ -235,7 +224,7 @@ button{border:none;cursor:pointer;font:inherit}
 .handset{position:absolute;width:21.8%;bottom:0;right:0;background:#16171a;
  padding:.67%;border-radius:16% / 7.5%;box-shadow:0 0 0 1px #858891,0 0 0 2px #191d26,0 14px 25px -8px #0717397d}
 #iphone{position:relative;border-radius:14% / 6.5%;overflow:hidden;aspect-ratio:640/1391}
-#iphone img,#iphone canvas{position:absolute;inset:0;width:100%;height:100%;user-select:none;-webkit-user-drag:none}
+#iphone img{position:absolute;inset:0;width:100%;height:100%;user-select:none;-webkit-user-drag:none}
 @media(max-width:520px){
  .devices{padding-bottom:5%}
  .handset{box-shadow:0 0 0 1px #141922,0 8px 14px -5px #0717396b}
@@ -267,31 +256,20 @@ button{border:none;cursor:pointer;font:inherit}
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <a class="more" href="#features">See what it does</a>
     </div>
-<p class="demo-note">Try every feature with a demo class before you subscribe.</p></div>
-<div class="board" role="group" aria-label="Interactive iPad and iPhone preview">
+<p class="demo-note">Try every feature with a demo class in the app before you subscribe.</p></div>
+<div class="board" role="group" aria-label="Canoe on iPad and iPhone">
 <div class="devices">
 <div class="pad">
-<div class="app-screen" id="ipad">
-<img data-view="Points" src="assets/ipad-goals.webp" alt="Canoe on iPad. Grade 4 is earning points for free choice time.">
-<img hidden data-view="Jobs" src="assets/ipad-jobs.webp" alt="Classroom jobs and their assigned helpers.">
-<img hidden data-view="Rewards" src="assets/ipad-rewards.webp" alt="Rewards including a class game, a homework pass and movie day.">
-<img hidden data-view="Secret Student" src="assets/ipad-secret.webp" alt="Jenni is revealed as the Secret Student.">
-<img hidden data-view="Mystery Items" src="assets/ipad-mystery.webp" alt="Bella found a pencil and earned a point.">
-<img hidden data-view="Schedule" src="assets/ipad-schedule.webp" alt="Day 1 with Lunch in progress and Art up next.">
-<img hidden data-view="Tools" src="assets/ipad-groups.webp" alt="Group Maker has made groups of three.">
-<canvas aria-hidden="true" width="2400" height="1800"></canvas>
-<div class="zones"></div>
+<div class="app-screen">
+  <img src="assets/ipad-goals.webp" alt="Canoe on iPad. Grade 4 is earning points for free choice time." width="1200" height="900">
 </div>
 </div>
 <div class="handset">
-  <div id="iphone" role="group" aria-label="iPhone points">
-    <img src="assets/iphone-points.webp" alt="Grade 4 on iPhone with Hunter and Tyler’s point controls." width="640" height="1391">
-    <canvas aria-hidden="true" width="1280" height="2782"></canvas>
-    <div class="zones"></div>
+  <div id="iphone">
+    <img src="assets/iphone-points.webp" alt="Canoe on iPhone showing Grade 4’s classroom points." width="640" height="1391">
   </div>
 </div>
 </div>
-<div class="caption"><button class="reset"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3v5h5M2.5 8a7.5 7.5 0 1 1 .5 5"/></svg>Reset</button></div>
 </div>
 
 </div>
@@ -403,7 +381,7 @@ button{border:none;cursor:pointer;font:inherit}
 <section id="pricing" class="pricing">
   <div class="wrap">
     <h2 class="section-title" style="margin-bottom:1rem">One subscription. Every feature.</h2>
-    <p class="sub">Billed monthly or yearly. Try a demo class first, and new subscribers may be eligible for a free trial.</p>
+    <p class="sub">Billed monthly or yearly. Try a demo class in the app first, and new subscribers may be eligible for a free trial.</p>
     <div class="plans">
       <div class="plan">
         <h3>Monthly</h3>
@@ -443,124 +421,4 @@ button{border:none;cursor:pointer;font:inherit}
   </div>
 </footer>
 
-<script>
-(() => {
-const all=s=>Array.from(document.querySelectorAll(s)),one=s=>document.querySelector(s);
-// Native iPad captures remain unchanged underneath the transparent controls.
-// Measurements use the 1200 × 900 coordinate space of the Grade 4 capture.
-const zones=one('#ipad .zones'), overlay=one('#ipad canvas');
-const images=Object.fromEntries(all('#ipad img').map(im=>[im.dataset.view,im]));
-
-const people=['Hunter','Tyler','Skye','Poppy','Flo'], start=[8,10,8,6,11], centers=[127.5,364,600,836,1072];
-let scores=start.slice(), view='Points';
-const ctx=overlay.getContext('2d');
-ctx.scale(2,2);
-function total(){return scores.reduce((a,b,i)=>a+b-start[i],107)}
-const phonePhoto=one('#iphone img'), phoneZones=one('#iphone .zones');
-const phoneCtx=one('#iphone canvas').getContext('2d');
-phoneCtx.scale(2,2);
-function drawPhone(){
- phoneCtx.clearRect(0,0,640,1391);
- if(!phonePhoto.naturalWidth)return;
- phoneCtx.font='bold 39px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
- phoneCtx.fillStyle='#08080a';
- phoneCtx.textAlign='center';
- [168,470].forEach((x,i)=>{
-  if(scores[i]===start[i])return;
-  phoneCtx.drawImage(phonePhoto,x-84,876,9,47,x-66,876,132,47);
-  phoneCtx.fillText(scores[i],x,915);
- });
-}
-phonePhoto.addEventListener('load',drawPhone);
-function drawScores(){
- drawPhone();
- ctx.clearRect(0,0,1200,900);
- const capture=images.Points;
- if(!capture.naturalWidth || view!=='Points')return;
- // Only repaint changed values. Sample the backdrop immediately beside each label.
- ctx.textAlign='center';
- ctx.font='bold 25px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
- ctx.fillStyle='#08080a';
- scores.forEach((n,i)=>{
-  if(n===start[i])return;
-  const x=centers[i];
-  ctx.drawImage(capture,Math.round(x)-56,590,10,34,x-41,590,82,34);
-  ctx.fillText(n,x,616.7);
- });
- const value=total();
- if(value===107)return;
- const remaining=Math.max(150-value,0);
- ctx.drawImage(capture,320,349,560,2,320,350,560,19);
- ctx.textAlign='left';
- ctx.font='400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
- ctx.fillStyle='rgba(255,255,255,.58)';
- ctx.fillText(remaining===0?'Goal reached':remaining+(remaining===1?' point to go':' points to go'),321,364);
- ctx.fillStyle='white';
- ctx.font='600 13.25px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
- ctx.textAlign='right';
- ctx.fillText(value+' / 150 points',879,364);
- ctx.drawImage(capture,321,329,558,1,321,330,558,14);
- const w=558*Math.min(value/150,1);
- for(const [size,colour] of [[558,'rgba(255,255,255,.19)'],[w,'#f58eb2']]){
-  ctx.fillStyle=colour;
-  ctx.beginPath();ctx.roundRect(321,332,size,10.4,5.2);ctx.fill();
- }
-}
-images.Points.addEventListener('load',drawScores);
-function hit(name,x,y,w,h,action,parent=zones){
- const [unitX,unitY]=parent===zones?[12,9]:[6.4,13.91];
- const button=document.createElement('button');
- button.setAttribute('aria-label',name);
- Object.assign(button.style,{left:(x-w/2)/unitX+'%',top:(y-h/2)/unitY+'%',width:w/unitX+'%',height:h/unitY+'%'});
- button.onclick=action; parent.append(button);
- return button;
-}
-function refresh(){
- drawScores();
- all('[data-index]').forEach(btn=>{
-  const i=Number(btn.dataset.index),n=scores[i];
-  btn.setAttribute('aria-label',people[i]+', '+n+' points. '+btn.dataset.action);
- });
-}
-function changeScore(i,delta){
- scores[i]=Math.max(0,scores[i]+delta);
- refresh();
-}
-function showView(next,keyboard=false){
- view=next;
- Object.entries(images).forEach(([key,img])=>img.hidden=key!==view);
- zones.replaceChildren();
- const first=['Points','Jobs','Rewards','Secret Student'].includes(view);
- const tabs=first?
- [['Points',473,70],['Jobs',540,60],['Rewards',613,84],['Secret Student',722,132],['More tabs',801,26]]:
- [['Previous tabs',368,31],['Mystery Items',489,124],['Schedule',598,91],['Tools',790,65],['First tabs',834,23]];
- for(const [key,x,w] of tabs){
-  const target=key==='More tabs'?'Mystery Items':key.endsWith('tabs')?'Points':key;
-  const b=hit(key,x,47,w,44,event=>showView(target,event.detail===0));
-  b.setAttribute('aria-pressed',String(view===key));
-  if(key===view && keyboard)b.focus({preventScroll:true});
- }
- if(view==='Tools'){
-  hit('Close Group Maker',820,190,52,46,()=>showView('Schedule'));
- }
- if(view==='Points')centers.forEach((x,i)=>{
-  [-1,1,5].forEach((d,j)=>{
-   const button=hit('',x+52*(j-1),650,51,54,()=>changeScore(i,d));
-   button.dataset.index=i;
-   button.dataset.action=['Subtract one point','Add one point','Add five points'][j];
-  });
- });
- refresh();
-}
-[167,470].forEach((x,i)=>{
- [-1,1,5].forEach((d,j)=>{
-  const button=hit('',x+80*(j-1),967,79,87,()=>changeScore(i,d),phoneZones);
-  button.dataset.index=i;
-  button.dataset.action=['Subtract one point','Add one point','Add five points'][j]+' on iPhone';
- });
-});
-one('.reset').onclick=()=>{scores=start.slice();showView('Points')};
-showView('Points');
-})();
-</script>
 </body></html>
